@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="author" content="Natalia Torres"> 
-    <meta name="description" content= "Natalia is an aspiring UX designer focused on creating human-centered experiences.">
+    <meta name="description" content= "Natalia is an UX researcher & designer focused on creating human-centered experiences.">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;700;900&display=swap" rel="stylesheet">
@@ -104,52 +104,73 @@
     <section id="projects" aria-labelledby="projects-heading">
         <h2 id="projects-heading">Projects</h2>
         <div class="articles"> 
-        <article>
-            <h3>ToMo</h3>
+        <article class="project" aria-label="ToMo project">
+    <h3>ToMo</h3>
+
+    <div class="carousel" role="group" aria-roledescription="carousel" aria-label="ToMo details">
+        <button type="button" class="prev" aria-label="Previous page">&#8249;</button>
+
+        <div class="slides" aria-live="polite">
+
+            <div class="slide">
                 <figure>
-                <img src="images/ToMo.png" alt="ToMo's Logo" width="150">
-                <figcaption>ToMo — a time management app focused on reducing phone distraction.</figcaption>
+                    <img src="images/ToMo.png" alt="ToMo's logo">
                 </figure>
- 
-                <p>A time management app designed to help people reduce phone addiction, stop procrastination, and stay productive</p>
-                <p>This is a personal project where I explored the problem,
-                developed the concept, worked on the branding, and created a working prototype.</p>
-                    
-                    <details>
-                    <summary>Why I made ToMo</summary>
-                    <p>Many of us pick up our phones to do one thing and end up losing
-                        an hour. I wanted to design an app that works with people's habits
-                        instead of against them.</p>
-                    </details>
- 
-            <h4>What I explored</h4>
-                <ul>
-                    <li>How phone use can interfere with productivity</li>
-                    <li>How productivity tools can feel too restrictive</li>
-                    <li>How social features could make productivity more engaging</li>
-                    <li>How a focus session could help users become more aware of their habits</li>
-                </ul>
- 
-                    <details>
-                        <summary>What I learned</summary>
-                        <p> Working on ToMo helped me understand that designing an
-                            experience is not only about making something look good.
-                            It is also about understanding the problem, thinking about
-                            people's behaviors, and making decisions based on what
-                            users actually need!
-                        </p>
-                    </details>
-                <p>
-                    <a href="#">View ToMo project</a>
-                </p>
-            
-        </article>
+                <div class="slide-text">
+                    <h4>What it is</h4>
+                    <p>A time management app designed to help people reduce phone addiction,
+                    stop procrastination, and stay productive.</p>
+                    <p>This is a personal project where I explored the problem, developed
+                    the concept, worked on the branding, and created a working prototype.</p>
+                </div>
+            </div>
+
+            <div class="slide">
+                <figure>
+                    <img src="images/tomo-why.png" alt="Describe this image here">
+                </figure>
+                <div class="slide-text">
+                    <h4>Why I made ToMo</h4>
+                    <p>Many of us pick up our phones to do one thing and end up losing an hour.
+                    I wanted to design an app that works with people's habits instead of against them.</p>
+                </div>
+            </div>
+
+            <div class="slide">
+                <div class="slide-text">
+                    <h4>What I explored</h4>
+                    <ul>
+                        <li>How phone use can interfere with productivity</li>
+                        <li>How productivity tools can feel too restrictive</li>
+                        <li>How social features could make productivity more engaging</li>
+                        <li>How a focus session could help users become more aware of their habits</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="slide">
+                <figure>
+                    <img src="images/tomo-prototype.png" alt="Describe this image here">
+                </figure>
+                <div class="slide-text">
+                    <h4>What I learned</h4>
+                    <p>Designing an experience is not only about making something look good.
+                    It is about understanding the problem, thinking about people's behaviors,
+                    and making decisions based on what users actually need.</p>
+                    <p><a href="tomo.html">View ToMo project</a></p>
+                </div>
+            </div>
+
+        </div>
+
+        <button type="button" class="next" aria-label="Next page">&#8250;</button>
+    </div>
+
+    <p class="slide-count" aria-hidden="true"></p>
+</article>
  
         <article>
             <h3>More projects coming soon!</h3>
-                <p>I am working on new projects that explore UX,
-                technology, and human-centered design. I will add more
-                projects here as I develop them.</p>
  
         </article>
         </div>

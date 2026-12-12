@@ -339,6 +339,79 @@ body.dark-mode footer {
   background: var(--color-pink);
 }
  
+/* Project carousel */
+.carousel {
+    display: grid;
+    grid-template-columns: auto 1fr auto;
+    align-items: center;
+    gap: 0.75rem;
+}
+
+.slides {
+    min-width: 0;   /* lets the slide shrink on small screens */
+}
+
+.slide {
+    display: grid;
+    gap: 1.5rem;
+    align-items: center;
+}
+
+/* Without this, display: grid overrides the hidden attribute
+   and every page shows at once */
+.slide[hidden] {
+    display: none;
+}
+
+.slide figure {
+    margin: 0;
+}
+
+.slide figure img {
+    display: block;
+    width: 100%;
+    max-width: 16rem;
+    height: auto;
+    margin: 0 auto;
+}
+
+.carousel button {
+    width: 2.75rem;
+    height: 2.75rem;
+    font-size: 1.75rem;
+    line-height: 1;
+    cursor: pointer;
+    border: 3px solid var(--color-brown);
+    border-radius: 50%;
+    background: var(--color-yellow);
+    color: var(--color-brown);
+    box-shadow: 3px 3px 0 var(--color-orange);
+}
+
+.carousel button:hover {
+    background: var(--color-brown);
+    color: var(--color-yellow);
+}
+
+.carousel button:focus-visible {
+    outline: 3px solid var(--color-blue);
+    outline-offset: 3px;
+}
+
+.slide-count {
+    margin: 0.5rem 0 0;
+    text-align: center;
+    font-weight: 700;
+}
+
+/* Image on the left, text on the right from tablet size up */
+@media (min-width: 100px) {
+    .slide {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+
 /* ==========================================================
    media queries add-ons with min-widths
    ========================================================== */
@@ -388,10 +461,7 @@ body.dark-mode footer {
     h3 {
         font-size: 2rem;
     }
- 
-    .articles {
-        grid-template-columns: repeat(2, 1fr);
-    }
+
 }
 
 /*
@@ -438,7 +508,7 @@ body.dark-mode footer {
 /* large desktop: wider content */
 @media (min-width: 1200px) {
     :root {
-        --content: 64rem;
+        --content: 75rem;
     }
 }
 
