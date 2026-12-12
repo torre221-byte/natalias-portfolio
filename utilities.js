@@ -10,7 +10,8 @@ window.onload = function () {
     toggleButton.setAttribute('aria-label', isDark ? 'Switch to light mode' : 'Switch to dark mode');
   });
 
-  // Project carousels
+  // Project carousels // AI helped me organizing this carousel for JS//
+
   document.querySelectorAll('.project').forEach(card => {
     const slides = card.querySelectorAll('.slide');
     const count = card.querySelector('.slide-count');
