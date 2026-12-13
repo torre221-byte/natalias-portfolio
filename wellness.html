@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Case study: Course project.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <title>MSU Wellness App Case Study | Natalia Torres</title>
+</head>
+<body>
+  <header>
+    <nav aria-label="Back to home">
+        <a href="index.html#projects">&larr; Back to projects</a>
+    </nav>
+  </header>
+
+  <main class="case-study">
+    <h1>MSU Wellness App</h1>
+    <p>A concept for an AI-powered wellness app that helps MSU students find workout classes at the new Student Recreation and Wellness Center that fit their level, goals, and unpredictable schedules.</p>
+
+    <section aria-labelledby="summary-heading">
+        <h2 id="summary-heading">Summary</h2>
+        <ul>
+            <li><strong>Role:</strong> UX researcher and designer (individual course project)</li>
+            <li><strong>Timeline:</strong> Fall 2026, MI420 course project</li>
+            <li><strong>Tools:</strong> Hand-drawn wireframes, storyboard, and paper prototype</li>
+            <li><strong>Status:</strong> Concept and prototype (not built or launched)</li>
+        </ul>
+    </section>
+
+    <section aria-labelledby="research-heading">
+        <h2 id="research-heading">Research</h2>
+        <p>I started by studying three existing fitness apps: Crunch, BetterMe, and Fitbod. For each one, I noted what works well and what I would improve.</p>
+        <ul>
+            <li><strong>Crunch:</strong> Members can use any Crunch gym with a built-in scanner and book classes in the app, which makes the process convenient. But the app does not guide users toward a workout or give them a personalized plan.</li>
+            <li><strong>BetterMe:</strong> The home screen puts daily activities and progress in one place, so it is easy to see what is done and what is left. But some options are spread across tabs and are harder to find.</li>
+            <li><strong>Fitbod:</strong> Workout information is organized into clear sections that are easy to scan. But the sections can feel overwhelming, and a simpler layout with more visual separation would show users where to look first.</li>
+        </ul>
+        <p>From these apps, I learned that a fitness app should make important information easy to find while still giving personalized recommendations. For my wireframe, I wanted to keep navigation simple, with AI recommendations and progress easy to see without a crowded screen.</p>
+    </section>
+
+    <section aria-labelledby="process-heading">
+        <h2 id="process-heading">Process</h2>
+        <h3>Task analysis and wireframe</h3>
+        <p>I broke Maya's goal into an eight-step task analysis: log in with an MSU NetID, choose a fitness level, goals, and availability, open the Workouts tab, view the classes ranked for her, check a class's details, pick a time, register, and confirm with a reminder that updates her weekly plan.</p>
+        <p>I then sketched a wireframe of this flow. The screen I cared about most was Screen 4, the AI-ranked class list, because it is where the personalization first becomes visible. It needed to make sense before anyone could register. I planned to watch whether users noticed the labels and match percentages, understood that the list was ranked by the level and goals they chose, and knew to tap "Details." I also wanted to see if the "Log Workouts" section below the list distracted people from choosing a class.</p>
+        
+        <figure>
+            <img src="images/sketch2.png" alt="Describe the image">
+        </figure>
+
+        <h3>Paper Prototype</h3>
+        <p>I turned the wireframe into a paper prototype with a cardboard phone frame and paper screens, so I could check the flow before building a higher-fidelity version.</p>
+
+        <figure>
+            <img src="images/paperprototype1.png" alt="Describe the image">        </figure>
+
+        <h3> Interactive Prototype</h3>
+        <p>For the interactive prototype,the brief defined the story (a senior studying Information Science who wants to fit in a workout between classes during midterms week), an AI assistant called Sparty AI, MSU green and white styling, and a bottom navigation with four tabs: Plan, Workouts, Resources, and Profile.</p>
+        <p>It also listed six tasks that had to work from start to finish: log in, view the weekly schedule, find an AI-ranked class, register and confirm, set a reminder, and view progress and the weekly plan. I wrote in the design principles from class too. For reassuring feedback, I asked for loading states, toasts, a confirmation pop-up, and a success screen after key actions. For consistency, I asked for the same buttons, colors, and bottom navigation everywhere. For navigability, I asked for back buttons, always-visible navigation, and a Cancel option on pop-ups so users are never stuck. For intuitive interaction, I asked for clear labels like Register, Confirm, Check in, and View my plan.</p>
+
+        <figure>
+            <img src="images/msuapp.png" alt="Describe the image">
+        </figure>
+
+    </section>
+
+    <section aria-labelledby="outcome-heading">
+        <h2 id="outcome-heading">Outcome and reflection</h2>
+        <p>The result is a clickable prototype that takes a student from logging in to registering for a class, setting a reminder, and checking their weekly progress. I also filmed a short walkthrough that follows a student from a study spot on campus to a workout class and back to class.</p>
+        
+        <h3>What I learned</h3>
+        <p>Designing for students means paying attention to how they actually live, not how an app assumes they do. Studying other apps showed me that important actions need to be easy to find without making the screen feel crowded. Testing showed me that recommendations help, but people still want control: the ability to cancel, switch, and browse beyond what the AI suggests.</p>
+
+        <h3>What I would do next</h3>
+        <p>I would make the three changes from testing: add a way to cancel or switch classes, add more classes and events to browse, and give Sparty AI a better logo and mascot. Then I would test the updated prototype with more MSU students.</p>
+    </section>
+  </main>
+
+  <footer>
+    <nav aria-label="Footer navigation">
+        <a href="index.html#projects">Back to projects</a>
+    </nav>
+    <p><small>Copyright &copy; 2026 Natalia Torres</small></p>
+  </footer>
+</body>
+</html>

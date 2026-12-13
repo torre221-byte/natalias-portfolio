@@ -569,3 +569,30 @@ body.dark-mode #contact a:hover {
   color: var(--color-brown);
 }
 
+.case-study img {
+    max-width: 100%;
+    height: auto;
+}
+
+.case-study section {
+    margin-bottom: 3rem;
+}
+
+.screens {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1rem;
+}
+
+.screens figure {
+    flex: 1 1 140px;
+    max-width: 200px;
+    margin: 0;
+}
+
+.screens img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
