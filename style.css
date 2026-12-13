@@ -23,7 +23,7 @@
     box-sizing: border-box;
 }
  
-/* LAYOUT (Grid): header / main / footer */
+/* LAYOUT: header / main / footer */
 body {
     display: grid;
     grid-template-columns: 1fr;
@@ -92,7 +92,7 @@ header img {
     padding: 0.5rem 1rem;
 }
  
-/* NAVIGATION (Flexbox): */
+/* NAVIGATION: */
 
 .wayfinder ul {
     display: flex;
@@ -139,7 +139,7 @@ section {
     box-shadow: var(--shadow);
 }
  
-/* Polaroids: mobile = centered under the logo, in normal flow */
+/* Polaroids: mobile = centered under the logo*/
 .polaroids {
     position: relative;
     width: 18rem;
@@ -357,8 +357,6 @@ body.dark-mode footer {
     align-items: center;
 }
 
-/* Without this, display: grid overrides the hidden attribute
-   and every page shows at once */
 .slide[hidden] {
     display: none;
 }
@@ -404,13 +402,11 @@ body.dark-mode footer {
     font-weight: 700;
 }
 
-/* Image on the left, text on the right from tablet size up */
 @media (min-width: 100px) {
     .slide {
         grid-template-columns: 1fr 1fr;
     }
 }
-
 
 /* ==========================================================
    media queries add-ons with min-widths
@@ -444,7 +440,7 @@ body.dark-mode footer {
     }
 }
  
-/* tablets / small laptops: bigger headings, projects become two columns */
+/* tablets / small laptops: bigger headings */
 @media (min-width: 900px) {
     :root {
         --page-margin: 4rem;
@@ -555,7 +551,7 @@ body.dark-mode article p,
 body.dark-mode article li,
 body.dark-mode article summary,
 body.dark-mode article figcaption {
-  color: #4E3822;
+  color: var(--color-bg);
 }
 
 body.dark-mode #aboutme a,
@@ -569,6 +565,42 @@ body.dark-mode #contact a:hover {
   color: var(--color-brown);
 }
 
+/* Dark mode: project cards */
+body.dark-mode #projects article {
+  background: #3a2a1a;            /* slightly darker than the page */
+  border-color: var(--color-bg);  /* the lighter border */
+}
+
+/* Dark mode: links inside the cards */
+body.dark-mode #projects article a {
+  color: var(--color-yellow);
+}
+
+body.dark-mode #projects article a:hover {
+  background: var(--color-yellow);
+  color: var(--color-brown);
+}
+
+/* Dark mode: slide images and arrow buttons */
+body.dark-mode .slide figure img {
+  border-color: var(--color-bg);
+}
+
+body.dark-mode .carousel button {
+  border-color: var(--color-bg);
+}
+
+body.dark-mode .carousel button:hover {
+  background: var(--color-bg);
+  color: var(--color-brown);
+}
+
+/* Dark mode: the yellow intro box needs dark text */
+body.dark-mode #hero {
+  color: var(--color-brown);
+}
+
+/* Case study pages */
 .case-study img {
     max-width: 100%;
     height: auto;
