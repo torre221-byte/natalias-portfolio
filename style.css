@@ -520,28 +520,74 @@ body.dark-mode {
   color: #f6f0e6;
 } 
 
-/* TOGGLE THEME*/
+/* AI helped with the code below. 
+AI prompt: (Sent an image of how I want the style of the button to look like) 
+how do I use that kinda button for my dark mode and light mode*/
+
+/* TOGGLE THEME: sun / switch / moon */
 #theme-toggle {
   position: absolute;
   top: 0.75rem;
   right: var(--page-margin);
   z-index: 3;
-  width: 3.25rem;
-  height: 3.25rem;
-  padding: 0;
-  font-size: 0.85rem;
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  padding: 0.45rem 0.85rem;
   cursor: pointer;
-  border: 1.5px solid #4E3822;
-  border-radius: 50%;
-  background: #4E3822;
-  color: #f6f0e6;
+  background: var(--color-bg);
+  border: 2px solid var(--color-brown);
+  border-radius: 999px;
+  box-shadow: 3px 3px 0 var(--color-pink);
 }
 
-body.dark-mode #theme-toggle {
-  background: #f6f0e6;
-  border-color: #f6f0e6;
-  color: #4E3822;
+#theme-toggle:focus-visible {
+  outline: 3px solid var(--color-blue);
+  outline-offset: 3px;
 }
+
+#theme-toggle .track {
+  position: relative;
+  width: 2.75rem;
+  height: 1.5rem;
+  background: #e3dccf;
+  border-radius: 999px;
+}
+
+#theme-toggle .knob {
+  position: absolute;
+  top: 0.2rem;
+  left: 0.2rem;
+  width: 1.1rem;
+  height: 1.1rem;
+  background: var(--color-pink);
+  border-radius: 50%;
+  transition: transform 0.25s ease;
+}
+
+/* The sun is highlighted in light mode, the moon in dark mode */
+#theme-toggle .icon-sun  { color: var(--color-pink); }
+#theme-toggle .icon-moon { color: #8a8175; }
+
+/* Dark mode */
+body.dark-mode #theme-toggle {
+  background: #3a2a1a;
+  border-color: var(--color-bg);
+}
+
+body.dark-mode #theme-toggle .track {
+  background: #6b5237;
+}
+
+body.dark-mode #theme-toggle .knob {
+  transform: translateX(1.25rem);
+  background: var(--color-yellow);
+}
+
+body.dark-mode #theme-toggle .icon-sun  { color: #8a8175; }
+body.dark-mode #theme-toggle .icon-moon { color: var(--color-yellow); }
+
+/* AI helped ended here */
 
 /* Dark mode features on portfolio */
 body.dark-mode article,

@@ -1,13 +1,10 @@
 window.onload = function () {
-  // Theme toggle
+    // Theme toggle
   const toggleButton = document.getElementById('theme-toggle');
 
   toggleButton.addEventListener('click', () => {
-    document.body.classList.toggle('dark-mode');
-
-    const isDark = document.body.classList.contains('dark-mode');
-    toggleButton.textContent = isDark ? 'light☀️' : 'dark🌙';
-    toggleButton.setAttribute('aria-label', isDark ? 'Switch to light mode' : 'Switch to dark mode');
+    const isDark = document.body.classList.toggle('dark-mode');
+    toggleButton.setAttribute('aria-checked', isDark);
   });
 
   // Project carousels // AI helped me organizing this carousel for JS//

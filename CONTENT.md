@@ -1,5 +1,5 @@
 # Natalia Torres Portfolio
-Natalia is an aspiring UX designer focused on creating human-centered experiences.
+Natalia is a UX researcher & designer focused on creating human-centered experiences.
 
 I am interested in understanding people, exploring problems, and using technology to create experiences that are useful and easy to understand.
 
